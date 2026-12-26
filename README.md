@@ -4,4 +4,6 @@ Jogo de matemática em português do Brasil: oito lojas, 25 etapas, explicaçõe
 
 Jogar: https://viniciuspauli-create.github.io/rua-das-contas/
 
-É uma página única (`index.html`), sem instalação. O nome e o progresso de quem joga ficam salvos só no navegador da própria pessoa.
+São dois arquivos (`index.html` e `sons.js`), sem instalação. O nome e o progresso de quem joga ficam salvos só no navegador da própria pessoa.
+
+Sons gravados com licença CC0; a origem de cada um está em [CREDITOS.md](CREDITOS.md).
