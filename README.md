@@ -1,6 +1,6 @@
 # Rua das Contas
 
-Jogo de matemática em português do Brasil: oito lojas, 25 etapas, explicações com situações do dia a dia, flashcards e um quintal com o cachorro Caramelo e três gatinhos.
+Jogo de matemática em português do Brasil: oito lojas, 25 etapas, treino de tabuada, explicações com situações do dia a dia, flashcards e um quintal com o cachorro Caramelo e três gatinhos.
 
 Jogar: https://viniciuspauli-create.github.io/rua-das-contas/
 
